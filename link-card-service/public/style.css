@@ -1,0 +1,126 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f5f6f8;
+  --fg: #1a1a1a;
+  --muted: #6b7280;
+  --card-bg: #ffffff;
+  --border: #e2e4e9;
+  --accent: #4f46e5;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1115;
+    --fg: #f2f2f2;
+    --muted: #9aa0aa;
+    --card-bg: #1a1d24;
+    --border: #2a2e37;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.wrap {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 48px 20px 80px;
+}
+
+h1 { font-size: 1.9rem; margin-bottom: 4px; }
+.lead { color: var(--muted); margin-top: 0; }
+
+.form {
+  display: flex;
+  gap: 8px;
+  margin: 24px 0;
+}
+
+.form input {
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+  color: var(--fg);
+  font-size: 1rem;
+}
+
+.form button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.form button:hover { opacity: 0.9; }
+
+.status { color: var(--muted); }
+.status.error { color: #dc2626; }
+
+.card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--card-bg);
+}
+
+.card-image-wrap {
+  width: 100%;
+  aspect-ratio: 1200 / 630;
+  background: var(--border);
+  overflow: hidden;
+}
+.card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card-body { padding: 14px 16px; }
+.card-site { font-size: 0.8rem; color: var(--muted); margin: 0 0 4px; }
+.card-title { font-size: 1.1rem; margin: 0 0 6px; }
+.card-desc {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.embed { margin-top: 20px; }
+.embed label { display: block; font-size: 0.85rem; color: var(--muted); margin-bottom: 6px; }
+.embed textarea {
+  width: 100%;
+  font-family: monospace;
+  font-size: 0.8rem;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+  color: var(--fg);
+  resize: vertical;
+}
+.embed button {
+  margin-top: 8px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+  color: var(--fg);
+  cursor: pointer;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Link Card Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <h1>Link Card Generator</h1>
+    <p class="lead">URLを入力すると、OGPメタデータから自動でリンクカードを生成します。</p>
+
+    <form id="form" class="form">
+      <input id="url" type="url" placeholder="https://example.com" required>
+      <button type="submit">生成する</button>
+    </form>
+
+    <p id="status" class="status" hidden></p>
+
+    <section id="result" class="result" hidden>
+      <a id="card" class="card" target="_blank" rel="noopener noreferrer">
+        <div class="card-image-wrap">
+          <img id="card-image" class="card-image" alt="">
+        </div>
+        <div class="card-body">
+          <p id="card-site" class="card-site"></p>
+          <h2 id="card-title" class="card-title"></h2>
+          <p id="card-desc" class="card-desc"></p>
+        </div>
+      </a>
+      <div class="embed">
+        <label for="embed-code">埋め込みHTML</label>
+        <textarea id="embed-code" readonly rows="4"></textarea>
+        <button id="copy-btn" type="button">コピー</button>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
